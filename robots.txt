@@ -1,4 +1,28 @@
 User-agent: *
 Allow: /
 
+# OpenAI: ChatGPT Search, model crawler and user-requested visits
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic: Claude Search, user-requested visits and model crawler
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Google: Gemini training and grounding control
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://patriciopiris.github.io/sitemap.xml

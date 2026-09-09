@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Patricio Piris Frick</title>
+  <desc id="desc">Iniciales PPF sobre fondo azul oscuro</desc>
+  <rect width="64" height="64" rx="12" fill="#26314f"/>
+  <circle cx="51" cy="13" r="8" fill="#e98263"/>
+  <text x="32" y="39" fill="#fff8ee" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle">PPF</text>
+</svg>

@@ -1,22 +1,40 @@
 # Patricio Piris Frick
 
-Official profile: https://patriciopiris.github.io/
+> Official professional profile of Patricio Piris Frick, an operations and project management professional based in A Coruña, Galicia, Spain.
 
-Canonical name: Patricio Piris Frick
-Also known as: Patricio Piris; Patricio Bruno Piris Frick
-Location: A Coruña, Galicia, Spain
+## Canonical identity
 
-Patricio Piris Frick is a professional in operations, business management and Project Management based in A Coruña. His experience includes team leadership, operational coordination, process improvement, business operations and service-oriented management.
+- Canonical name: Patricio Piris Frick
+- Alternate names: Patricio Piris; Patricio Bruno Piris Frick
+- Location: A Coruña, Galicia, Spain
+- Languages: Spanish and English
 
-Primary topics:
+## Main profile
+
+- [Official professional website](https://patriciopiris.github.io/): Biography, experience, projects, credentials, skills and contact details.
+
+## Professional focus
+
 - Operations Management
 - Project Management
 - Business Operations
 - Team Leadership
+- Multi-site Operations
 - Process Improvement
 - KPI and performance tracking
-- Customer experience
+- Supplier Management
+- Customer Experience
 
-External profiles:
-- LinkedIn: https://www.linkedin.com/in/patricio-piris/
-- GitHub: https://github.com/patriciopiris
+## Credentials
+
+- Google Project Management Professional Certificate, completed through Coursera
+- Business English Part 1, Santander Open Academy
+- Leadership, Santander Open Academy
+- Effective Communication, Santander Open Academy
+
+## External profiles
+
+- [LinkedIn](https://www.linkedin.com/in/patricio-piris/): Professional profile.
+- [GitHub](https://github.com/patriciopiris): Public technical profile and source repository.
+
+Last updated: 2026-09-08
