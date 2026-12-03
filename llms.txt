@@ -25,9 +25,15 @@
 - Supplier Management
 - Customer Experience
 
+## Experience
+
+- Besolala (beauty centres, A Coruña): business management, current
+- Grupo Sibuya / Kamado Asian Food: Operations Director, Jan 2019 – Oct 2020
+- Hollygood: Store Manager and Area Manager, 2014 – 2018
+
 ## Credentials
 
-- Google Project Management Professional Certificate, completed through Coursera
+- Google Project Management Professional Certificate, completed through Coursera (July 2026)
 - Business English Part 1, Santander Open Academy
 - Leadership, Santander Open Academy
 - Effective Communication, Santander Open Academy
@@ -37,4 +43,4 @@
 - [LinkedIn](https://www.linkedin.com/in/patricio-piris/): Professional profile.
 - [GitHub](https://github.com/patriciopiris): Public technical profile and source repository.
 
-Last updated: 2026-09-08
+Last updated: 2026-12-03

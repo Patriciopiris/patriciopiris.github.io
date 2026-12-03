@@ -7,6 +7,8 @@
   <meta name="description" content="Perfil profesional de Patricio Piris Frick, especialista en operaciones, gestión multisede, coordinación de equipos y mejora continua con más de 10 años de experiencia.">
   <meta name="author" content="Patricio Piris Frick">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#26314f">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://patriciopiris.github.io/">
 
   <meta property="og:type" content="profile">
@@ -16,10 +18,12 @@
   <meta property="og:url" content="https://patriciopiris.github.io/">
   <meta property="og:site_name" content="Patricio Piris Frick">
 
-  <meta property="og:image" content="https://patriciopiris.github.io/patricio-piris-frick.png">
-  <meta property="og:image:alt" content="Patricio Piris Frick, profesional de Operations y Project Management">
-  <meta name="twitter:image" content="https://patriciopiris.github.io/patricio-piris-frick.png">
-  <meta name="twitter:image:alt" content="Patricio Piris Frick, profesional de Operations y Project Management">
+  <meta property="og:image" content="https://patriciopiris.github.io/patricio-piris-frick.jpg">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Patricio Piris Frick, profesional de operaciones y gestión de proyectos">
+  <meta name="twitter:image" content="https://patriciopiris.github.io/patricio-piris-frick.jpg">
+  <meta name="twitter:image:alt" content="Patricio Piris Frick, profesional de operaciones y gestión de proyectos">
 
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Patricio Piris Frick | Operaciones y gestión multisede">
@@ -29,12 +33,21 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "image": "https://patriciopiris.github.io/patricio-piris-frick.png",
+    "image": "https://patriciopiris.github.io/patricio-piris-frick.jpg",
     "name": "Patricio Piris Frick",
+    "alternateName": ["Patricio Piris", "Patricio Bruno Piris Frick"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "A Coruña",
+      "addressRegion": "Galicia",
+      "addressCountry": "ES"
+    },
+    "knowsLanguage": ["es", "en"],
     "url": "https://patriciopiris.github.io/",
     "email": "mailto:patriciopiris@icloud.com",
     "sameAs": [
-      "https://www.linkedin.com/in/patricio-piris/"
+      "https://www.linkedin.com/in/patricio-piris/",
+      "https://github.com/patriciopiris"
     ],
     "jobTitle": "Profesional de operaciones y gestión multisede",
     "knowsAbout": [
@@ -48,7 +61,9 @@
     "hasCredential": [
       {
         "@type": "EducationalOccupationalCredential",
-        "name": "Google Project Management Professional Certificate"
+        "name": "Google Project Management Professional Certificate",
+        "dateCreated": "2026-07-21",
+        "recognizedBy": { "@type": "Organization", "name": "Google" }
       },
       {
         "@type": "EducationalOccupationalCredential",
@@ -606,6 +621,23 @@
       color: var(--slate);
     }
 
+    .timeline-item ul {
+      margin: 0.75rem 0 0;
+      padding-left: 1.1rem;
+      color: var(--slate);
+    }
+
+    .timeline-item li + li {
+      margin-top: 0.3rem;
+    }
+
+    .certificate-card a {
+      display: inline-block;
+      margin-top: 0.8rem;
+      color: var(--navy);
+      font-weight: 750;
+    }
+
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -923,7 +955,7 @@
           <div>
             <p class="eyebrow">Operaciones · equipos · mejora continua</p>
             <h1>Patricio Piris Frick</h1>
-            <p class="lead">Profesional de operaciones con más de 10 años de experiencia en gestión multisede, coordinación de equipos y mejora de procesos en entornos dinámicos.</p>
+            <p class="lead">Profesional de operaciones con más de 10 años de experiencia en gestión multisede, coordinación de equipos y mejora de procesos en entornos dinámicos. Con base en A Coruña.</p>
             <div class="hero-actions" aria-label="Enlaces principales">
               <a class="button button-primary" href="mailto:patriciopiris@icloud.com">Contactar por email</a>
               <a class="button button-secondary" href="https://www.linkedin.com/in/patricio-piris/" target="_blank" rel="noopener noreferrer">Ver LinkedIn</a>
@@ -934,7 +966,7 @@
             <div class="profile-card">
               <div class="profile-visual">
                 <div class="photo-frame">
-                  <img class="profile-photo" src="patricio-piris-frick.png" alt="Patricio Piris Frick, profesional de Operations y Project Management">
+                  <img class="profile-photo" width="640" height="800" fetchpriority="high" src="patricio-piris-frick.jpg" alt="Patricio Piris Frick, profesional de operaciones y gestión de proyectos">
                   <span class="monogram">PPF</span>
                 </div>
               </div>
@@ -1015,12 +1047,44 @@
             <p class="eyebrow">Experiencia</p>
             <h2>Trayectoria en gestión, operaciones y equipos.</h2>
           </div>
-          <p>Un resumen breve de una trayectoria centrada en operaciones, gestión diaria, equipos y mejora continua.</p>
+          <p>Más de 10 años en restauración organizada, retail y servicios, siempre cerca de la operación diaria.</p>
         </div>
 
-        <div class="text-block">
-          <p>Más de 10 años de experiencia profesional en entornos operativos y multisede, con foco en la coordinación de equipos, la organización del trabajo diario y la mejora de procesos.</p>
-          <p>A lo largo de mi trayectoria he trabajado en contextos dinámicos donde la calidad del servicio, la comunicación interna y la capacidad de resolver con criterio son claves para mantener una operación sólida y sostenible.</p>
+        <div class="timeline">
+          <article class="timeline-item">
+            <p class="period">Actualidad</p>
+            <div>
+              <h3>Besolala · Centros de estética</h3>
+              <p class="role">Gestión de negocio · A Coruña</p>
+              <p>Gestión integral de centros de estética: equipos, proveedores, presupuestos, marketing y presencia digital.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <p class="period">Ene. 2019 – Oct. 2020</p>
+            <div>
+              <h3>Grupo Sibuya · Kamado Asian Food</h3>
+              <p class="role">Dirección de operaciones</p>
+              <ul>
+                <li>Seguimiento de ventas, costes laborales, mermas y productividad.</li>
+                <li>Estandarización de procesos y elaboración de procedimientos operativos.</li>
+                <li>Creación de fichas visuales de recetas para agilizar el trabajo y reducir tiempos.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <p class="period">2014 – 2018</p>
+            <div>
+              <h3>Hollygood</h3>
+              <p class="role">Gerente de establecimiento · Area Manager</p>
+              <ul>
+                <li>Dirección de equipos de hasta 50 personas: selección, horarios y seguimiento del rendimiento.</li>
+                <li>Gestión presupuestaria, negociación con proveedores y seguimiento de KPI.</li>
+                <li>Formación de equipos y auditorías de estándares de servicio.</li>
+              </ul>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -1037,7 +1101,7 @@
 
         <div class="grid-3">
           <article class="project-card">
-            <h3>Coordinacion multisede</h3>
+            <h3>Coordinación multisede</h3>
             <p>Organización de prioridades, seguimiento operativo y alineación entre distintos puntos de trabajo para mantener criterios comunes y una experiencia consistente.</p>
           </article>
 
@@ -1066,9 +1130,10 @@
 
         <div class="grid-3">
           <article class="certificate-card">
-            <small>Google</small>
+            <small>Google · Coursera · Julio 2026</small>
             <h3>Google Project Management Professional Certificate</h3>
             <p>Formación en fundamentos de gestión de proyectos, planificación, seguimiento, comunicación y ejecución estructurada.</p>
+            <a href="https://www.coursera.org/account/accomplishments/professional-cert/V4N957DAOYXU" target="_blank" rel="noopener noreferrer">Verificar credencial</a>
           </article>
 
           <article class="certificate-card">
@@ -1119,7 +1184,11 @@
             <span>Atención al cliente</span>
             <span>Planificación operativa</span>
             <span>Seguimiento de indicadores</span>
-            <span>Formacion de equipos</span>
+            <span>Formación de equipos</span>
+            <span>Gestión presupuestaria</span>
+            <span>Análisis de costes y mermas</span>
+            <span>SAP Business One</span>
+            <span>Marketing digital y SEO</span>
             <span>Gestión de proveedores</span>
           </div>
         </div>

@@ -4,11 +4,11 @@
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://patriciopiris.github.io/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://patriciopiris.github.io/patricio-piris-frick.png</image:loc>
+      <image:loc>https://patriciopiris.github.io/patricio-piris-frick.jpg</image:loc>
     </image:image>
   </url>
 </urlset>
