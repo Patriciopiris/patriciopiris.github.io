@@ -43,4 +43,4 @@
 - [LinkedIn](https://www.linkedin.com/in/patricio-piris/): Professional profile.
 - [GitHub](https://github.com/patriciopiris): Public technical profile and source repository.
 
-Last updated: 2026-12-03
+Last updated: 2026-12-18

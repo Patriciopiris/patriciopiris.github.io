@@ -8,6 +8,8 @@
   <meta name="author" content="Patricio Piris Frick">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#26314f">
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://patriciopiris.github.io/">
 
@@ -19,6 +21,7 @@
   <meta property="og:site_name" content="Patricio Piris Frick">
 
   <meta property="og:image" content="https://patriciopiris.github.io/patricio-piris-frick.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="640">
   <meta property="og:image:height" content="800">
   <meta property="og:image:alt" content="Patricio Piris Frick, profesional de operaciones y gestión de proyectos">
@@ -32,7 +35,13 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://patriciopiris.github.io/",
+    "inLanguage": "es",
+    "dateModified": "2026-12-18",
+    "mainEntity": {
     "@type": "Person",
+    "@id": "https://patriciopiris.github.io/#person",
     "image": "https://patriciopiris.github.io/patricio-piris-frick.jpg",
     "name": "Patricio Piris Frick",
     "alternateName": ["Patricio Piris", "Patricio Bruno Piris Frick"],
@@ -50,6 +59,7 @@
       "https://github.com/patriciopiris"
     ],
     "jobTitle": "Profesional de operaciones y gestión multisede",
+    "worksFor": { "@type": "Organization", "name": "Besolala" },
     "knowsAbout": [
       "Operaciones",
       "Gestión multisede",
@@ -78,6 +88,7 @@
         "name": "Comunicación Efectiva - Santander Open Academy"
       }
     ]
+    }
   }
   </script>
 
@@ -93,7 +104,7 @@
       --navy: #26314f;
       --slate: #5d6474;
       --ink: #20273c;
-      --muted: #6f7280;
+      --muted: #5f6271;
       --line: rgba(38, 49, 79, 0.16);
       --paper: rgba(255, 250, 240, 0.78);
       --white: #ffffff;
@@ -104,6 +115,11 @@
 
     * {
       box-sizing: border-box;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--peach);
+      outline-offset: 3px;
     }
 
     html {
@@ -226,6 +242,7 @@
     .hero {
       position: relative;
       min-height: calc(100vh - 72px);
+      min-height: calc(100svh - 72px);
       display: grid;
       align-items: center;
       padding: clamp(4.5rem, 8vw, 7rem) 0 clamp(3rem, 6vw, 5rem);
@@ -389,10 +406,6 @@
       z-index: 1;
     }
 
-    .profile-photo.is-missing {
-      display: none;
-    }
-
     .monogram {
       color: var(--navy);
       font-size: clamp(2.9rem, 7vw, 5rem);
@@ -430,6 +443,8 @@
     }
 
     .section {
+      content-visibility: auto;
+      contain-intrinsic-size: auto 900px;
       padding: clamp(4rem, 7vw, 6.5rem) 0;
       background: rgba(255, 250, 240, 0.34);
       border-top: 1px solid rgba(38, 49, 79, 0.08);
@@ -857,6 +872,14 @@
     }
 
     @media (max-width: 640px) {
+      .site-header {
+        position: static;
+      }
+
+      section {
+        scroll-margin-top: 1rem;
+      }
+
       .nav {
         width: min(100% - 1.25rem, var(--max));
       }
@@ -934,9 +957,7 @@
 
   <header class="site-header" aria-label="Cabecera principal">
     <nav class="nav" aria-label="Navegación principal">
-      <a class="brand" href="#inicio" aria-label="Ir al inicio">
-        <span>Patricio Piris Frick</span>
-      </a>
+      <a class="brand" href="#inicio">Patricio Piris Frick</a>
       <div class="nav-links">
         <a href="#sobre-mi">Sobre mí</a>
         <a href="#experiencia">Experiencia</a>
@@ -966,8 +987,12 @@
             <div class="profile-card">
               <div class="profile-visual">
                 <div class="photo-frame">
-                  <img class="profile-photo" width="640" height="800" fetchpriority="high" src="patricio-piris-frick.jpg" alt="Patricio Piris Frick, profesional de operaciones y gestión de proyectos">
-                  <span class="monogram">PPF</span>
+                  <picture>
+                    <source type="image/avif" srcset="patricio-piris-frick-420.avif 420w, patricio-piris-frick-640.avif 640w" sizes="(max-width: 640px) 200px, 210px">
+                    <source type="image/webp" srcset="patricio-piris-frick-420.webp 420w, patricio-piris-frick-640.webp 640w" sizes="(max-width: 640px) 200px, 210px">
+                    <img class="profile-photo" width="640" height="800" fetchpriority="high" src="patricio-piris-frick.jpg" alt="Patricio Piris Frick, profesional de operaciones y gestión de proyectos">
+                  </picture>
+                  <span class="monogram" aria-hidden="true">PPF</span>
                 </div>
               </div>
               <div class="profile-summary">
